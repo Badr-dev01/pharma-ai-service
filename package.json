@@ -1,0 +1,21 @@
+{
+  "name": "pharma-ai-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified AI service for Pharmacy CRM: chatbot, recommendations, and stock forecasting.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "lint": "echo \"(add ESLint config if needed)\"",
+    "prepare": "node -e \"import('fs').then(fs=>{ if(!fs.existsSync('.env')) fs.writeFileSync('.env','OPENAI_API_KEY=\\nPORT=3001\\n')})\""
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "openai": "^4.59.0"
+  }
+}
